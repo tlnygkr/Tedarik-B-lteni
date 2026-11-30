@@ -4,28 +4,28 @@
   "gosterge": "Küresel risk iştahı",
   "durum": "Temkinli",
   "skor": -1,
-  "aciklama": "VIX 28 (20 üstü gergin). Yapay zekâ hisselerinde sert dalgalanma; yatırımcılar riskten kaçmaya hazır."
+  "aciklama": "VIX 23,7'ye geriledi (20 üstü hâlâ gergin); ABD vadelileri teknoloji öncülüğünde yükselişte, ancak Fed artırımı beklentisi temkini koruyor."
  },
  {
   "kod": "R2",
   "gosterge": "Küresel faiz yönü",
   "durum": "Sıkılaşma",
   "skor": -1,
-  "aciklama": "Fed (9 Aralık) ve ECB'nin (17 Aralık) faiz artırması bekleniyor. Para pahalanıyor."
+  "aciklama": "Para piyasaları Fed'in 9 Aralık'ta 25 baz puan artırımını tamamen fiyatlıyor; ABD 10 yıllık getirisi %4,94 (+9 bp). ECB kararı 17 Aralık'ta."
  },
  {
   "kod": "R3",
   "gosterge": "Dolar",
   "durum": "Güçlü",
   "skor": -1,
-  "aciklama": "Dolar endeksi 19 ayın zirvesine yakın. Güçlü dolar gelişen ülke paraları ve emtialar için baskıdır."
+  "aciklama": "Fed artırımı beklentisiyle dolar 20 ayın zirvesine yakın; EUR/USD 1,09 civarında. TCMB dolar satış kuru 50,8109 TL'ye çıktı."
  },
  {
   "kod": "R4",
   "gosterge": "Türkiye risk algısı",
   "durum": "Kırılgan",
   "skor": -1,
-  "aciklama": "BIST 100 Cuma günü %2,18 yükselişle 10.977 puandan kapattı ve dolar/TL sabah 50,82 ile sakin; ancak CDS (24 Kasım: 274) 7 ayın zirvesinde ve 10 yıllık faiz rekor bölgesinde."
+  "aciklama": "BIST 100 13:00'te %0,32 artışla 11.012 puanda, dolar/TL 50,81 ile sakin; ancak CDS (24 Kasım: 274) 7 ayın zirvesinde ve tahvil faizleri yüksek (2028 vadeli gösterge %38,73)."
  },
  {
   "kod": "R5",
@@ -37,8 +37,8 @@
  {
   "kod": "R6",
   "gosterge": "Enerji ve emtia",
-  "durum": "Yüksek, gevşiyor",
+  "durum": "Yüksek, oynak",
   "skor": -1,
-  "aciklama": "Brent anlık 91,86 dolar; Reuters'a göre petrol Kasım'da yaklaşık %20 kayba yöneldi, OPEC+ kotaları sabit tuttu. Hürmüz'de olaylar haftalık dörtten yediye çıktı; Baltık Kuru Yük Endeksi 3.137 ile haftayı %4,6 artışla kapattı."
+  "aciklama": "Brent 92,10 dolar (16:30); OPEC+ kararları erteledi, petrol aylık kayba yöneliyor. Husiler Cidde'yi hedef aldı, Hürmüz'de tanker vuruldu; spot doğal gaz GRF 22.240 TL ile günlük %4 arttı."
  }
 ]
