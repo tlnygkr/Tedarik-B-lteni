@@ -1,1 +1,44 @@
-[{"kod": "R1", "gosterge": "Küresel risk iştahı", "durum": "Temkinli", "skor": -1, "aciklama": "VIX 28 (20 üstü gergin). Yapay zekâ hisselerinde sert dalgalanma; yatırımcılar riskten kaçmaya hazır."}, {"kod": "R2", "gosterge": "Küresel faiz yönü", "durum": "Sıkılaşma", "skor": -1, "aciklama": "Fed (9 Aralık) ve ECB'nin (17 Aralık) faiz artırması bekleniyor. Para pahalanıyor."}, {"kod": "R3", "gosterge": "Dolar", "durum": "Güçlü", "skor": -1, "aciklama": "Dolar endeksi 19 ayın zirvesine yakın. Güçlü dolar gelişen ülke paraları ve emtialar için baskıdır."}, {"kod": "R4", "gosterge": "Türkiye risk algısı", "durum": "Kırılgan", "skor": -1, "aciklama": "BIST 100 bugün %2,26 yükselişle 10.986 puana toparlandı; ancak CDS (24 Kasım: 274) 7 ayın zirvesinde ve 10 yıllık faiz rekor bölgesinde."}, {"kod": "R5", "gosterge": "Türkiye enflasyonu", "durum": "Yüksek, düşüş durdu", "skor": -1, "aciklama": "Ekim %29,77, beklentinin üzerinde. Yıl sonu beklentisi %30; faiz indirimleri yavaşlayabilir."}, {"kod": "R6", "gosterge": "Enerji ve emtia", "durum": "Yukarı baskı", "skor": -1, "aciklama": "Brent anlık 91,58 dolar (gün içinde yatay), The National'a göre yakın vadeli kontrat haftalık yaklaşık %7 yukarıda; Baltık Kuru Yük Endeksi 3.152 ile 29 Eylül'den beri en yüksekte; ons altın %3 toparlandı."}]
+[
+ {
+  "kod": "R1",
+  "gosterge": "Küresel risk iştahı",
+  "durum": "Temkinli",
+  "skor": -1,
+  "aciklama": "VIX 28 (20 üstü gergin). Yapay zekâ hisselerinde sert dalgalanma; yatırımcılar riskten kaçmaya hazır."
+ },
+ {
+  "kod": "R2",
+  "gosterge": "Küresel faiz yönü",
+  "durum": "Sıkılaşma",
+  "skor": -1,
+  "aciklama": "Fed (9 Aralık) ve ECB'nin (17 Aralık) faiz artırması bekleniyor. Para pahalanıyor."
+ },
+ {
+  "kod": "R3",
+  "gosterge": "Dolar",
+  "durum": "Güçlü",
+  "skor": -1,
+  "aciklama": "Dolar endeksi 19 ayın zirvesine yakın. Güçlü dolar gelişen ülke paraları ve emtialar için baskıdır."
+ },
+ {
+  "kod": "R4",
+  "gosterge": "Türkiye risk algısı",
+  "durum": "Kırılgan",
+  "skor": -1,
+  "aciklama": "BIST 100 Cuma günü %2,18 yükselişle 10.977 puandan kapattı ve dolar/TL sabah 50,82 ile sakin; ancak CDS (24 Kasım: 274) 7 ayın zirvesinde ve 10 yıllık faiz rekor bölgesinde."
+ },
+ {
+  "kod": "R5",
+  "gosterge": "Türkiye enflasyonu",
+  "durum": "Yüksek, düşüş durdu",
+  "skor": -1,
+  "aciklama": "Ekim %29,77, beklentinin üzerinde. Yıl sonu beklentisi %30; faiz indirimleri yavaşlayabilir."
+ },
+ {
+  "kod": "R6",
+  "gosterge": "Enerji ve emtia",
+  "durum": "Yüksek, gevşiyor",
+  "skor": -1,
+  "aciklama": "Brent anlık 91,86 dolar; Reuters'a göre petrol Kasım'da yaklaşık %20 kayba yöneldi, OPEC+ kotaları sabit tuttu. Hürmüz'de olaylar haftalık dörtten yediye çıktı; Baltık Kuru Yük Endeksi 3.137 ile haftayı %4,6 artışla kapattı."
+ }
+]
