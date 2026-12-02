@@ -1,21 +1,21 @@
 {
  "edition": {
   "date": {
-   "tr": "1 Aralık 2026, Salı",
-   "en": "Tuesday, 1 December 2026"
+   "tr": "2 Aralık 2026, Çarşamba",
+   "en": "Wednesday, 2 December 2026"
   },
   "slot": {
-   "tr": "Öğleden sonra baskısı (17:00)",
-   "en": "Afternoon edition (17:00)"
+   "tr": "Sabah baskısı (08:00)",
+   "en": "Morning edition (08:00)"
   },
   "generated": {
-   "tr": "Hazırlanma: 01.12.2026 16:51 TSİ",
-   "en": "Compiled: 1 Dec 2026 16:51 TRT"
+   "tr": "Hazırlanma: 02.12.2026 08:06 TSİ",
+   "en": "Compiled: 2 Dec 2026 08:06 TRT"
   }
  },
  "lede": {
-  "tr": "Sabahtan bu yana Hürmüz'de üç tankerin mayına çarptığı yönündeki iddialar Körfez kaynaklı tedarikte riskin yüksek kaldığını teyit ederken petrol fiyatları yukarı yönlü seyrini korudu. Yurt içinde imalat PMI sanayide daralmanın derinleştiğini ve tedarikçi teslim sürelerinin tüm sektörlerde uzadığını gösterdi; dolar küresel ölçekte zirvesinden geri çekilirken euro güçlendi ve kur planlaması bu haftanın veri takvimine bağlı kaldı.",
-  "en": "Since this morning, claims that three tankers hit mines in Hormuz have confirmed that risk to Gulf-sourced supply remains high, and oil prices have kept their upward bias. At home, the manufacturing PMI showed the industrial contraction deepening and supplier delivery times lengthening across all sectors; the dollar eased from its global highs while the euro firmed, keeping FX planning tied to this week's data calendar."
+  "tr": "Hürmüz'de mayın iddiaları sonrası geçişlerin neredeyse durması ve petrol fiyatlarının yüksek seyri, Körfez kaynaklı hammadde tedarikinde ve petrol bazlı girdilerde maliyet baskısını canlı tutuyor. Asya–Akdeniz navlunu Kuzey Avrupa'dan ayrışarak yükselirken yurt içinde akaryakıt zammı kara taşımacılığı maliyetlerini artırıyor. Dolar küresel ölçekte güçlü, euro zayıf seyrederken kur ve ödeme planlamasında yarın açıklanacak enflasyon verisi ve gelecek haftaki Fed ve TCMB kararları belirleyici olacak.",
+  "en": "Near-halted Hormuz transits after the mine claims and elevated oil prices are keeping cost pressure alive on Gulf-sourced raw materials and oil-linked inputs. Asia–Mediterranean freight is rising apart from North Europe, while at home the fuel price increase lifts road haulage costs. With the dollar strong globally and the euro weak, tomorrow's inflation data and next week's Fed and CBRT decisions will steer FX and payment planning."
  },
  "risk": [
   {
@@ -24,10 +24,10 @@
     "en": "Freight"
    },
    "level": "red",
-   "trend": "flat",
+   "trend": "up",
    "note": {
-    "tr": "Aralık artışları yürürlükte",
-    "en": "December increases in effect"
+    "tr": "Akdeniz hattı ayrışarak yükseliyor",
+    "en": "Med lane rising separately"
    }
   },
   {
@@ -38,8 +38,8 @@
    "level": "amber",
    "trend": "flat",
    "note": {
-    "tr": "Euro güçlendi, TL sakin",
-    "en": "Euro firmer, lira calm"
+    "tr": "Dolar güçlü, TÜFE yarın",
+    "en": "Dollar strong, CPI tomorrow"
    }
   },
   {
@@ -50,8 +50,8 @@
    "level": "red",
    "trend": "up",
    "note": {
-    "tr": "Hürmüz'de yeni mayın olayları",
-    "en": "New Hormuz mine incidents"
+    "tr": "Brent yükseldi, akaryakıta zam",
+    "en": "Brent up, fuel price hike"
    }
   },
   {
@@ -60,10 +60,10 @@
     "en": "Raw materials"
    },
    "level": "amber",
-   "trend": "up",
+   "trend": "flat",
    "note": {
-    "tr": "Teslim süreleri tüm sektörlerde uzuyor",
-    "en": "Lead times lengthening everywhere"
+    "tr": "Körfez tedariki kısıtlı sürüyor",
+    "en": "Gulf supply still constrained"
    }
   },
   {
@@ -84,28 +84,34 @@
    {
     "tag": "today",
     "ref": 0,
-    "tr": "Körfez menşeli yolda olan polimer ve kimyasal yüklemeleri için tedarikçi ve forwarder'lardan gemi konumu ve güncel varış tarihinin bugün teyit edilmesi değerlendirilmeli.",
-    "en": "Confirming vessel position and updated arrival dates with suppliers and forwarders today for Gulf-origin polymer and chemical cargo in transit should be considered."
+    "tr": "Körfez menşeli yolda olan ve yüklenecek polimer ve kimyasal siparişleri için gemi konumu ve güncel varış tarihlerinin tedarikçi ve forwarder'lardan bugün teyit edilmesi değerlendirilmeli.",
+    "en": "Confirming vessel positions and updated arrival dates today with suppliers and forwarders for Gulf-origin polymer and chemical orders in transit or awaiting loading should be considered."
    },
    {
     "tag": "week",
     "ref": 1,
-    "tr": "Henüz rezerve edilmemiş Aralık Asya yüklemelerinde PSS ve FAK dahil toplam navlun bedelinin forwarder'lardan yazılı alınması ve 3 Aralık WCI verisiyle karşılaştırılması önerilir.",
-    "en": "Obtaining written all-in freight quotes including PSS and FAK for unbooked December Asia shipments and comparing them with the 3 Dec WCI is recommended."
+    "tr": "Rezerve edilmemiş Aralık–Ocak Asya yüklemelerinde PSS dahil toplam navlun tekliflerinin yazılı alınması ve 3 Aralık WCI Şanghay–Cenova verisiyle karşılaştırılması önerilir.",
+    "en": "Obtaining written all-in freight quotes including PSS for unbooked December–January Asia shipments and comparing them with the 3 Dec WCI Shanghai–Genoa figure is recommended."
    },
    {
     "tag": "week",
     "ref": 2,
-    "tr": "Polimer ve solvent tedarikçilerinden Aralık tekliflerinin kısa geçerlilik süreleriyle ve petrol bazlı fiyat formülüyle istenmesi önerilir.",
-    "en": "Requesting December offers from polymer and solvent suppliers with short validity and an oil-linked price formula is recommended."
+    "tr": "Polimer ve solvent tedarikçilerinden Aralık tekliflerinin kısa geçerlilik süreli ve petrol endeksli fiyat formülüyle istenmesi önerilir.",
+    "en": "Requesting December offers from polymer and solvent suppliers with short validity and an oil-indexed price formula is recommended."
+   },
+   {
+    "tag": "watch",
+    "ref": 6,
+    "tr": "Karadeniz limanları üzerinden gelen alımlarda navlun ve savaş riski sigortası koşullarının teklif aşamasında netleştirilmesi faydalı olabilir.",
+    "en": "Clarifying freight and war-risk insurance terms at the quotation stage for purchases shipped via Black Sea ports may be worth considering."
    }
   ],
   "domestic": [
    {
     "tag": "week",
     "ref": 3,
-    "tr": "Kritik hammadde ve ambalaj kalemlerinde yerli tedarikçilerden teslim tarihlerinin yazılı teyit edilmesi ve gerekirse emniyet stoğu seviyelerinin gözden geçirilmesi önerilir.",
-    "en": "Written confirmation of delivery dates from domestic suppliers for critical raw material and packaging items, with a review of safety stock levels where needed, is recommended."
+    "tr": "Nakliyeci ve teslimli fiyat veren yerli tedarikçilerden gelecek yakıt kaynaklı fiyat revizyonu taleplerinin sözleşmelerdeki yakıt ayarlama maddeleriyle karşılaştırılarak değerlendirilmesi önerilir.",
+    "en": "Assessing fuel-driven price revision requests from hauliers and delivered-price domestic suppliers against contractual fuel adjustment clauses is recommended."
    },
    {
     "tag": "week",
@@ -116,14 +122,8 @@
    {
     "tag": "watch",
     "ref": 5,
-    "tr": "Enerji yoğun ambalaj ve kimyasal tedarikçilerinin Ocak fiyat listelerinde enerji kaynaklı artış taleplerinin takip edilmesi faydalı olabilir.",
-    "en": "Tracking energy-driven increase requests in energy-intensive packaging and chemical suppliers' January price lists may be worth considering."
-   },
-   {
-    "tag": "watch",
-    "ref": 6,
-    "tr": "Rusya ve Orta Asya bağlantılı kara yolu sevkiyatlarında nakliyecilerden geçiş belgesi durumunun teyit edilmesi faydalı olabilir.",
-    "en": "Confirming permit status with hauliers for road shipments linked to Russia and Central Asia may be worth considering."
+    "tr": "Kritik hammadde ve ambalaj kalemlerinde yerli tedarikçilerin teslim tarihlerinin yazılı teyidi ve emniyet stoğu seviyelerinin gözden geçirilmesi faydalı olabilir.",
+    "en": "Written confirmation of domestic suppliers' delivery dates for critical raw material and packaging items, and a review of safety stock levels, may be worth considering."
    }
   ]
  },
@@ -138,13 +138,13 @@
     "en": "50.8380"
    },
    "change": {
-    "tr": "+0,0271 (+%0,05) · alış 50,7466",
-    "en": "+0.0271 (+0.05%) · buying 50.7466"
+    "tr": "Piyasa 07:04: 50,87",
+    "en": "Market 07:04: 50.87"
    },
    "dir": "up",
    "asof": {
-    "tr": "1 Ara, TCMB 15:30 gösterge kuru",
-    "en": "1 Dec, CBRT 15:30 indicative rate"
+    "tr": "1 Ara TCMB 15:30 kuru · bugün geçerli",
+    "en": "1 Dec CBRT 15:30 rate · valid today"
    },
    "url": "https://www.canligaste.com/tcmb-nin-1-aralik-2026-gosterge-niteligindeki-doviz-kurlari-aciklandi/961309/",
    "tcmb": {
@@ -163,13 +163,13 @@
     "en": "55.4804"
    },
    "change": {
-    "tr": "+0,0461 (+%0,08) · alış 55,3806",
-    "en": "+0.0461 (+0.08%) · buying 55.3806"
+    "tr": "Piyasa 07:04: 55,28",
+    "en": "Market 07:04: 55.28"
    },
-   "dir": "up",
+   "dir": "down",
    "asof": {
-    "tr": "1 Ara, TCMB 15:30 gösterge kuru",
-    "en": "1 Dec, CBRT 15:30 indicative rate"
+    "tr": "1 Ara TCMB 15:30 kuru · bugün geçerli",
+    "en": "1 Dec CBRT 15:30 rate · valid today"
    },
    "url": "https://www.canligaste.com/tcmb-nin-1-aralik-2026-gosterge-niteligindeki-doviz-kurlari-aciklandi/961309/",
    "tcmb": {
@@ -184,39 +184,19 @@
     "en": "Brent crude (live, $/bbl)"
    },
    "value": {
-    "tr": "93,00",
-    "en": "93.00"
+    "tr": "95,10",
+    "en": "95.10"
    },
    "change": {
-    "tr": "+2,56 (+%2,83)",
-    "en": "+2.56 (+2.83%)"
+    "tr": "+0,31 (+%0,33)",
+    "en": "+0.31 (+0.33%)"
    },
    "dir": "up",
    "asof": {
-    "tr": "1 Ara, 16:30 TSİ (BigPara/Foreks)",
-    "en": "1 Dec, 16:30 TRT (BigPara/Foreks)"
+    "tr": "2 Ara, 07:44 TSİ (BigPara/Foreks)",
+    "en": "2 Dec, 07:44 TRT (BigPara/Foreks)"
    },
    "url": "https://bigpara.hurriyet.com.tr/kobi/dunya-emtia-borsalari/brent-petrol/"
-  },
-  {
-   "label": {
-    "tr": "Doğalgaz spot – Türkiye GRF (TL/1000 m³)",
-    "en": "Natural gas spot – Türkiye GRF (TRY/1000 m³)"
-   },
-   "value": {
-    "tr": "23.129",
-    "en": "23,129"
-   },
-   "change": {
-    "tr": "önceki gün GRF bulunamadı · hacim 19,4 mn TL",
-    "en": "prior-day GRF not found · volume TRY 19.4m"
-   },
-   "dir": "flat",
-   "asof": {
-    "tr": "30 Kas gaz günü (EPİAŞ)",
-    "en": "30 Nov gas day (EPİAŞ)"
-   },
-   "url": "https://www.ekoturk.com/sektorler/spot-enerji-piyasasinda-guncel-fiyatlar-aciklandi"
   },
   {
    "label": {
@@ -244,19 +224,19 @@
     "en": "SCFI (index)"
    },
    "value": {
-    "tr": "3.504",
-    "en": "3,504"
+    "tr": "3.570",
+    "en": "3,570"
    },
-   "dir": "down",
+   "dir": "up",
    "change": {
-    "tr": "−%1,9 h/h (üst üste 3. düşüş)",
-    "en": "−1.9% w/w (3rd weekly fall)"
+    "tr": "+%1,9 h/h (3 haftalık düşüş sona erdi)",
+    "en": "+1.9% w/w (3-week decline ended)"
    },
    "asof": {
-    "tr": "20 Kas",
-    "en": "20 Nov"
+    "tr": "27 Kas",
+    "en": "27 Nov"
    },
-   "url": "https://finance.biggo.com/news/0ac71d9a-bbe7-417f-9194-faa4d606cd8a"
+   "url": "https://ccaih.com/en/news/scfi-rebound-november-27-mediterranean-divergence-december-fabric-import-quote-guide-2027"
   },
   {
    "label": {
@@ -306,8 +286,8 @@
     "en": "3 Dec 2026"
    },
    "text": {
-    "tr": "TÜİK Kasım enflasyonu (TÜFE / Yİ-ÜFE); aynı gün Drewry WCI",
-    "en": "TurkStat November CPI / PPI; Drewry WCI the same day"
+    "tr": "TÜİK Kasım enflasyonu (TÜFE / Yİ-ÜFE, 10:00); aynı gün Drewry WCI ve ABD EIA stok verisi",
+    "en": "TurkStat November CPI / PPI (10:00); Drewry WCI and US EIA inventories the same day"
    }
   },
   {
@@ -356,14 +336,14 @@
    "cat": "geo",
    "priority": true,
    "tr": {
-    "title": "Hürmüz'de yeni olay: Devrim Muhafızları üç tankerin boğazdan çıkarken mayına çarptığını açıkladı",
-    "summary": "İran Devrim Muhafızları Deniz Kuvvetleri 1 Aralık'ta, Hürmüz Boğazı'ndan çıkmaya çalışan üç petrol tankerinin İran'ın 'izinsiz' saydığı güzergâhta mayınlara çarpıp yandığını duyurdu; üçüncüsünün Umman'ın Musandam yarımadası kuzeyinde vurulduğu belirtildi. Gemilerin adı, bayrağı ve mürettebat durumu açıklanmadı; Reuters, deniz güvenliği kuruluşlarının bildirdiği olay sayısının Muhafızların iddialarından az olduğunu ve her zaman örtüşmediğini not ediyor. ABD Merkez Kuvvetler Komutanlığı (CENTCOM) ise 29 Kasım akşamı boğazda mayın döşemeye çalışan bir İran insansız deniz aracını vurduğunu açıklamıştı.",
-    "impact": "Körfez çıkışlı polimer ve kimyasal yüklemelerinde gecikme ve savaş riski primi baskısı sabahtan bu yana artmış durumda; Körfez menşeli siparişlerde yükleme ve teslim tarihlerinin tedarikçilerle haftalık teyit edilmesi ve kritik kalemlerde emniyet stoğunun gözden geçirilmesi önerilir."
+    "title": "Hürmüz'de mayın iddiaları sonrası geçişler neredeyse durdu; İran yeniden açılışı ABD'nin şartlarına bağladı",
+    "summary": "İran Devrim Muhafızları'nın 1 Aralık'ta üç tankerin Umman'ın Musandam yarımadası kuzeyinde mayına çarptığını açıklamasının ardından, iddialar bağımsız bir deniz güvenliği kuruluşunca henüz doğrulanmadı; gemilerin adı ve bayrağı da açıklanmadı. IMF PortWatch verilerine göre boğazdan 29 Kasım'da yalnızca 3 geçiş kaydedildi; kriz öncesi günlük ortalama 85 civarındaydı. Tahran, ABD'nin İran limanlarına yönelik deniz ablukasını kaldırması başta olmak üzere taleplerini karşılamadan boğazı tam olarak açmayacağını yineliyor.",
+    "impact": "Körfez çıkışlı polimer, kimyasal ve ambalaj hammaddesi yüklemelerinde gecikme ve savaş riski primi sürüyor; Körfez menşeli siparişlerde yükleme ve varış tarihlerinin tedarikçi ve forwarder'larla teyit edilmesi ve alternatif menşelerden (Avrupa, Asya) teklif alınması değerlendirilmeli."
    },
    "en": {
-    "title": "New Hormuz incident: Revolutionary Guards say three tankers hit mines while leaving the strait",
-    "summary": "Iran's Revolutionary Guards navy said on 1 December that three oil tankers trying to leave the Strait of Hormuz struck mines and caught fire on a route Iran deems unauthorised, the third north of Oman's Musandam peninsula. The vessels' names, flags and crew status were not disclosed; Reuters notes that maritime security agencies report fewer incidents than the Guards and that the accounts do not always match. US Central Command said on the evening of 29 November it had struck an Iranian uncrewed surface vessel trying to lay mines in the strait.",
-    "impact": "Delay and war-risk premium pressure on Gulf-origin polymer and chemical cargo has increased since this morning; weekly confirmation of loading and delivery dates with suppliers on Gulf-origin orders, and a review of safety stock for critical items, is recommended."
+    "title": "Hormuz transits near standstill after mine claims; Iran ties reopening to US conditions",
+    "summary": "After Iran's Revolutionary Guards said on 1 December that three tankers hit mines north of Oman's Musandam peninsula, the claims have not yet been confirmed by an independent maritime security body and the ships' names and flags remain undisclosed. IMF PortWatch recorded only 3 transits through the strait on 29 November, against a pre-crisis daily average of about 85. Tehran reiterates it will not fully reopen the strait until Washington meets its demands, chiefly lifting the naval blockade of Iranian ports.",
+    "impact": "Delays and war-risk premiums persist for Gulf-origin polymer, chemical and packaging raw material cargo; confirming loading and arrival dates with suppliers and forwarders on Gulf-origin orders, and requesting quotes from alternative origins (Europe, Asia), should be considered."
    },
    "sources": [
     {
@@ -371,12 +351,12 @@
      "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
     },
     {
-     "name": "Finansın Gündemi (1 Ara)",
-     "url": "https://www.finansingundemi.net/haber/hurmuz-bogazinda-bir-gunde-ucuncu-tanker-patlamasi/1916564"
+     "name": "Straits Daily Brief (1 Ara)",
+     "url": "https://straits.live/briefs/2026-12-01"
     },
     {
-     "name": "ABC News – canlı akış",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+     "name": "AND Magazine – Morning Brief (1 Ara)",
+     "url": "https://andmagazine.substack.com/p/morning-brief-1-december-2026"
     }
    ]
   },
@@ -384,23 +364,23 @@
    "cat": "logistics",
    "priority": true,
    "tr": {
-    "title": "Aralık navlun artışları yürürlükte: Uzak Doğu–Akdeniz'de %10–15'lik ek artış beklentisi sürüyor",
-    "summary": "Xeneta'nın 26 Kasım verilerine göre Uzak Doğu–Akdeniz ortalama spot navlunu 40'lık konteyner başına 5.114 dolar; haftalık %1,2, 14 Ekim'den bu yana %27 ve yıllık bazda %73 yukarıda. Xeneta'nın ön verileri Akdeniz yönünde Aralık başında %10–15'lik ek artışa işaret ediyor; Uzak Doğu–Kuzey Avrupa ise 3.393 dolarla yatay seyrediyor. Hatların Aralık PSS ve FAK fiyatları 1 Aralık itibarıyla geçerli; yeni Drewry WCI verisi 3 Aralık'ta gelecek.",
-    "impact": "Asya'dan Türkiye'ye konteyner maliyeti Aralık'ta yukarı yönlü; henüz rezerve edilmemiş yüklemelerde PSS ve FAK dahil toplam navlunun yazılı teyit edilmesi ve tedarikçi tekliflerinin bu toplam üzerinden karşılaştırılması değerlendirilmeli."
+    "title": "SCFI üç haftalık düşüşü sonlandırdı; Akdeniz hattı Kuzey Avrupa'dan ayrışarak yükseliyor",
+    "summary": "Şanghay Konteyner Navlun Endeksi (SCFI) 27 Kasım'da haftalık %1,9 artışla 3.569,54 puana çıkarak üç haftalık düşüşe son verdi. Drewry WCI bileşik endeksi 26 Kasım'da %3 düşüşle 4.032 dolar/FEU'ya gerilerken Şanghay–Cenova hattı %8 artışla 4.802 dolara yükseldi, Şanghay–Rotterdam ise 3.485 dolarda yatay kaldı. Hatların Aralık PSS ve FAK fiyatları 1 Aralık'tan itibaren geçerli; yeni WCI verisi 3 Aralık'ta açıklanacak.",
+    "impact": "Asya–Akdeniz/Türkiye yönünde navlun maliyeti Kuzey Avrupa'dan ayrışarak artıyor; henüz rezerve edilmemiş Aralık ve Ocak yüklemelerinde PSS dahil toplam navlunun forwarder'lardan yazılı alınması ve 3 Aralık WCI verisiyle karşılaştırılması önerilir."
    },
    "en": {
-    "title": "December rate increases in effect: further 10–15% rise still expected on Far East–Med",
-    "summary": "Xeneta data for 26 November put the average Far East–Mediterranean spot rate at $5,114/FEU, up 1.2% on the week, 27% since 14 October and 73% year on year. Xeneta's preliminary data point to a further 10–15% increase into the Mediterranean in early December, while Far East–North Europe is flat at $3,393. Carriers' December PSS and FAK rates apply from 1 December; the next Drewry WCI is due on 3 December.",
-    "impact": "Container costs from Asia to Türkiye are trending up in December; written all-in freight confirmation including PSS and FAK for shipments not yet booked, and comparing supplier offers on that total, should be considered."
+    "title": "SCFI ends three-week slide; Mediterranean lane decouples from North Europe and rises",
+    "summary": "The Shanghai Containerized Freight Index (SCFI) rose 1.9% on the week to 3,569.54 on 27 November, ending a three-week decline. The Drewry WCI composite fell 3% to $4,032/FEU on 26 November, but Shanghai–Genoa rose 8% to $4,802 while Shanghai–Rotterdam was flat at $3,485. Carriers' December PSS and FAK rates apply from 1 December; the next WCI is due on 3 December.",
+    "impact": "Freight costs on Asia–Mediterranean/Türkiye are rising apart from North Europe; obtaining written all-in quotes including PSS from forwarders for unbooked December and January shipments, and comparing them with the 3 Dec WCI, is recommended."
    },
    "sources": [
     {
-     "name": "Poland Insight / Xeneta, Drewry (28 Kas)",
-     "url": "https://polandinsight.com/container-freight-rates-november-2026/"
+     "name": "CCAIH – SCFI/WCI (27 Kas)",
+     "url": "https://ccaih.com/en/news/scfi-rebound-november-27-mediterranean-divergence-december-fabric-import-quote-guide-2027"
     },
     {
-     "name": "Hellenic Shipping News / Xeneta (27 Kas)",
-     "url": "https://www.hellenicshippingnews.com/xeneta-weekly-ocean-container-shipping-market-update-us-shippers-still-feeling-the-most-pain-despite-further-rate-increases-expected-into-europe-in-december/"
+     "name": "Market Intel Labs – SCFI",
+     "url": "https://marketintellabs.com/research/scfi-container-spot-index-rebounds-3569"
     }
    ]
   },
@@ -408,23 +388,75 @@
    "cat": "energy",
    "priority": false,
    "tr": {
-    "title": "Brent Hürmüz haberleriyle yükselişte; anlık fiyat 93,00 dolar",
-    "summary": "Brent, Hürmüz'deki mayın olayları ve Husilerin Suudi enerji altyapısına saldırılarıyla gün içinde yükseldi; Reuters'a göre 11:37 GMT'de %1,4 artışla 91,67 dolardaydı, anlık fiyat ise 16:30 TSİ itibarıyla varil başına 93,00 dolar (BigPara/Foreks). Körfez'e giden boş tanker kapasitesinin Ağustos sonundan bu yana yaklaşık %40 azaldığı bildirilirken ANZ, Körfez ham petrol ihracatının geçen hafta sonunda günlük 12,5 milyon varile çıktığını tahmin ediyor. Suudi Arabistan'ın Ocak'ta Asya'ya satış fiyatını üst üste üçüncü kez indirmesi ve rekora yakın ABD üretimi yükselişi sınırlıyor.",
-    "impact": "Arz bolluğu fiyatı sınırlarken Körfez'deki saldırılar oynaklığı yüksek tutuyor; polimer ve solvent tedarikçilerinden Aralık tekliflerinin kısa geçerlilik süreleriyle ve petrol bazlı fiyat formülüyle istenmesi önerilir."
+    "title": "Brent Hürmüz kaygılarıyla 95 dolar civarında; anlık fiyat 95,10 dolar",
+    "summary": "Brent, Hürmüz'deki mayın iddialarıyla 1 Aralık'ta varil başına 4 doların üzerinde yükseldi; Reuters'a göre 2 Aralık 02:12 GMT'de (05:12 TSİ) 95,00 dolardaydı, anlık fiyat ise 07:44 TSİ itibarıyla 95,10 dolar (BigPara/Foreks). Piyasa bir yanda fiziki akışlardaki aksaklıkları, diğer yanda ExxonMobil'in 2027 üretim hedefi ve Çin talebinin zirveyi görmüş olabileceği yönündeki değerlendirmeler gibi arz bolluğu işaretlerini tartıyor. ABD resmi stok verileri 3 Aralık'ta açıklanacak.",
+    "impact": "Petrol bazlı hammadde maliyetlerinde yukarı yönlü baskı sürüyor; polimer, solvent ve ambalaj tedarikçilerinden Aralık tekliflerinin kısa geçerlilik süreli ve petrol endeksli formülle istenmesi ve fiyat revizyonu taleplerinin bu çerçevede değerlendirilmesi önerilir."
    },
    "en": {
-    "title": "Brent higher on Hormuz news; live price $93.00",
-    "summary": "Brent rose during the day on the Hormuz mine incidents and Houthi attacks on Saudi energy infrastructure; Reuters had it up 1.4% at $91.67 at 11:37 GMT, and the live price was $93.00/bbl as of 16:30 TRT (BigPara/Foreks). Empty tanker capacity heading to the Gulf has reportedly fallen about 40% since late August, while ANZ estimates Gulf crude exports rose to about 12.5 million bpd at the end of last week. An expected third straight Saudi price cut to Asia for January and near-record US output cap gains.",
-    "impact": "Ample supply limits prices while Gulf attacks keep volatility high; requesting December offers from polymer and solvent suppliers with short validity and an oil-linked price formula is recommended."
+    "title": "Brent near $95 on Hormuz worries; live price $95.10",
+    "summary": "Brent rose more than $4 a barrel on 1 December on the Hormuz mine claims; Reuters had it at $95.00 at 02:12 GMT (05:12 TRT) on 2 December, and the live price was $95.10 as of 07:44 TRT (BigPara/Foreks). The market is weighing physical flow disruptions against signs of ample supply, such as ExxonMobil's 2027 output target and views that Chinese demand may have peaked. Official US inventory data are due on 3 December.",
+    "impact": "Upward pressure on oil-linked raw material costs persists; requesting December offers from polymer, solvent and packaging suppliers with short validity and an oil-indexed formula, and assessing price revision requests on that basis, is recommended."
    },
    "sources": [
     {
-     "name": "BNN Bloomberg / Reuters (1 Ara)",
-     "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/01/oil-rises-1-as-mideast-disruptions-counter-supply-glut-concern/"
+     "name": "KFGO / Reuters (2 Ara)",
+     "url": "https://kfgo.com/2026/12/01/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/"
     },
     {
      "name": "BigPara/Foreks – Brent",
      "url": "https://bigpara.hurriyet.com.tr/kobi/dunya-emtia-borsalari/brent-petrol/"
+    }
+   ]
+  },
+  {
+   "cat": "turkey",
+   "priority": false,
+   "tr": {
+    "title": "Akaryakıtta ÖTV kaynaklı zam: motorine litrede 3,60 TL, benzine 4,15 TL",
+    "summary": "1 Aralık'ta yürürlüğe giren ÖTV düzenlemesiyle motorinin litre fiyatı 3,60 TL, benzinin 4,15 TL arttı. Haberlere göre İstanbul Anadolu yakasında motorin litresi 88,20 TL, benzin 72,50 TL'ye yükseldi; fiyatlar istasyon ve dağıtıcıya göre farklılık gösterebiliyor. Brent'teki yükseliş pompa fiyatlarında ek baskı riski taşıyor.",
+    "impact": "Yurt içi kara taşımacılığı ve dağıtım maliyetlerinin artması bekleniyor; nakliyecilerden ve teslimli fiyat veren yerli tedarikçilerden gelebilecek yakıt kaynaklı fiyat revizyonu taleplerinin sözleşmelerdeki yakıt ayarlama maddeleriyle karşılaştırılması önerilir."
+   },
+   "en": {
+    "title": "Fuel prices up on excise (ÖTV) change: diesel +TRY 3.60/l, gasoline +TRY 4.15/l",
+    "summary": "With an excise tax (ÖTV) adjustment effective 1 December, diesel rose by TRY 3.60 per litre and gasoline by TRY 4.15. Reports put diesel at TRY 88.20/l and gasoline at TRY 72.50/l on Istanbul's Asian side; prices vary by station and distributor. Higher Brent carries a risk of further pump price pressure.",
+    "impact": "Domestic road haulage and distribution costs are expected to rise; comparing fuel-driven price revision requests from hauliers and delivered-price domestic suppliers against the fuel adjustment clauses in contracts is recommended."
+   },
+   "sources": [
+    {
+     "name": "Süper Kanal TV (2 Ara)",
+     "url": "https://www.superkanaltv.com/benzin-ve-motorin-fiyatlari-degisti-2-aralik-2026-guncel-akaryakit-fiyatlari"
+    },
+    {
+     "name": "Milli Gazete (1 Ara)",
+     "url": "https://www.milligazete.com.tr/benzin-ve-motorine-zam-lpgye-indirim-2-aralikta-akaryakit-fiyatlari-degisiyor"
+    }
+   ]
+  },
+  {
+   "cat": "turkey",
+   "priority": false,
+   "tr": {
+    "title": "Dolar küresel zirvesine yakın, euro geriledi; gözler 3 Aralık'taki Kasım enflasyonunda",
+    "summary": "Bugün gümrük ve faturalamada geçerli olan TCMB döviz satış kuru (1 Aralık 15:30) dolarda 50,8380, euroda 55,4804 TL; piyasa kuru ise 07:04 itibarıyla dolarda 50,87, euroda 55,28 TL. ABD'de Kasım imalat ISM endeksinin 55,4 gelmesi ve Fed'in 9 Aralık'ta faiz artırması beklentisiyle dolar 21 ayın zirvesine yakın seyrederken EUR/USD 1,0854'e geriledi. TÜİK Kasım enflasyonunu 3 Aralık 10:00'da açıklayacak; TCMB Piyasa Katılımcıları Anketi'nde yıl sonu TÜFE beklentisi %30,04'e yükselmişti.",
+    "impact": "Euronun dolar karşısında gerilemesi euro bazlı alımlarda kısa vadeli maliyet avantajı sağlayabilir; fatura para birimi ve döviz ödeme zamanlamasının 3 Aralık TÜFE, 9 Aralık Fed ve 10 Aralık TCMB kararları dikkate alınarak finans ekibiyle planlanması önerilir."
+   },
+   "en": {
+    "title": "Dollar near global highs, euro weaker; focus on November inflation on 3 December",
+    "summary": "The CBRT selling rate valid today for customs and invoicing (set 1 December 15:30) is TRY 50.8380 per dollar and TRY 55.4804 per euro; the market rate at 07:04 was TRY 50.87 per dollar and 55.28 per euro. With the US November ISM manufacturing index at 55.4 and a Fed hike expected on 9 December, the dollar is trading near a 21-month high and EUR/USD eased to 1.0854. TurkStat publishes November inflation on 3 December at 10:00; the CBRT Market Participants Survey had raised year-end CPI expectations to 30.04%.",
+    "impact": "A weaker euro against the dollar may offer a short-term cost advantage on euro purchases; planning invoice currency and FX payment timing with the finance team around the 3 Dec CPI, 9 Dec Fed and 10 Dec CBRT decisions is recommended."
+   },
+   "sources": [
+    {
+     "name": "YatırımX – döviz açılış (2 Ara)",
+     "url": "https://www.yatirimx.com.tr/piyasa/doviz-piyasasinda-yeni-gune-sinirli-yukselisle-baslandi-dolar-5086-tl/29089"
+    },
+    {
+     "name": "Ekotürk – Asya piyasaları (2 Ara)",
+     "url": "https://www.ekoturk.com/borsa/asya-borsalari-yukselise-gecti-fedin-faiz-artisi-beklentisi-dolari-guclendirdi"
+    },
+    {
+     "name": "Uzmanpara – Kasım enflasyon beklentisi",
+     "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/kasim-ayi-tefe-tufe-2026-enflasyon-beklentisi-kasim-enflasyonu-ne-zaman-aciklanacak-beklenti-yuzde-kac-7703569"
     }
    ]
   },
@@ -449,74 +481,22 @@
    ]
   },
   {
-   "cat": "turkey",
+   "cat": "geo",
    "priority": false,
    "tr": {
-    "title": "TCMB kuru dolarda 50,8380, euroda 55,4804 TL; dolar 20 ayın zirvesinden geri çekildi",
-    "summary": "TCMB'nin 1 Aralık 15:30'da belirlediği gösterge döviz satış kuru dolarda 50,8380 TL (önceki güne göre +%0,05), euroda 55,4804 TL (+%0,08) oldu. Dolar endeksi 11:30 itibarıyla %0,2 düşüşle 104,2'ye gerilerken EUR/USD 1,0920'ye çıktı; ECB Başkanı Lagarde enflasyonda yukarı, büyümede aşağı yönlü riskler bulunduğunu söyledi. Reuters'ın aktardığı CME FedWatch verilerine göre piyasalar Fed'in gelecek hafta 25 baz puan artırma olasılığını %92 görüyor.",
-    "impact": "Euronun güçlenmesi euro bazlı alımların TL maliyetini dolara göre daha fazla artırıyor; döviz cinsi ödemelerin ve fatura para biriminin 3 Aralık TÜFE, 9 Aralık Fed ve 10 Aralık TCMB kararları dikkate alınarak finans ekibiyle planlanması önerilir."
+    "title": "Karadeniz'de ticari gemilere saldırılar arttı; Odesa yakınında iki tahıl gemisi hedef alındı",
+    "summary": "ACLED verilerine göre Karadeniz ve Akdeniz'de gemilerin karıştığı saldırı sayısı 2026'nın ilk yarısındaki 11'den Temmuz'dan bu yana 52'ye yükseldi; deniz saldırılarında artık başlıca silah insansız hava ve deniz araçları. Ukrayna Başbakanı, geçen hafta Rusya'nın Odesa yakınında toplam 100 bin tonu aşan tahıl taşıyan iki yabancı yük gemisine saldırdığını açıkladı.",
+    "impact": "Karadeniz limanları bağlantılı deniz yüklemelerinde sigorta primi ve gecikme riski yükseliyor; Ukrayna, Rusya ve Romanya kaynaklı hammadde ve ambalaj alımlarında navlun ve sigorta koşullarının teklif aşamasında teyit edilmesi faydalı olabilir."
    },
    "en": {
-    "title": "CBRT rate at 50.8380 per dollar, 55.4804 per euro; dollar retreats from 20-month high",
-    "summary": "The CBRT indicative selling rate set at 15:30 on 1 December was TRY 50.8380 per dollar (+0.05% on the day) and TRY 55.4804 per euro (+0.08%). The dollar index eased 0.2% to 104.2 at 11:30 TRT while EUR/USD rose to 1.0920; ECB President Lagarde said inflation risks are to the upside and growth risks to the downside. Per CME FedWatch data cited by Reuters, markets price a 92% chance of a 25 bp Fed hike next week.",
-    "impact": "A firmer euro raises the lira cost of euro purchases more than dollar ones; planning FX payments and invoice currency with the finance team around the 3 Dec CPI, 9 Dec Fed and 10 Dec CBRT decisions is recommended."
+    "title": "Attacks on merchant ships rise in the Black Sea; two grain carriers targeted near Odesa",
+    "summary": "According to ACLED, attacks involving vessels in the Black Sea and Mediterranean rose from 11 in the first half of 2026 to 52 since July, with aerial and sea drones now the main weapon. Ukraine's prime minister said last week that Russia attacked two foreign cargo ships carrying more than 100,000 tonnes of grain near Odesa.",
+    "impact": "Insurance premium and delay risks are rising for sea cargo linked to Black Sea ports; confirming freight and insurance terms at the quotation stage for raw material and packaging purchases from Ukraine, Russia and Romania may be worth considering."
    },
    "sources": [
     {
-     "name": "Canlı Gaste / AA – TCMB kurları (1 Ara)",
-     "url": "https://www.canligaste.com/tcmb-nin-1-aralik-2026-gosterge-niteligindeki-doviz-kurlari-aciklandi/961309/"
-    },
-    {
-     "name": "En Son Dakika / AA – Avrupa borsaları (1 Ara)",
-     "url": "https://www.ensondakika.com.tr/avrupa-borsalari-pozitif-seyrediyor-1-aralik-2026/752086/"
-    },
-    {
-     "name": "Paratic / Reuters (1 Ara)",
-     "url": "https://paratic.com/altin-dolarin-gerilemesiyle-3665-dolara-yukseldi/"
-    }
-   ]
-  },
-  {
-   "cat": "energy",
-   "priority": false,
-   "tr": {
-    "title": "Spot doğal gazda referans fiyat 23.129 TL; 2 Aralık elektrik PTF ortalaması 3.117,90 TL/MWh",
-    "summary": "EPİAŞ verilerine göre 30 Kasım gaz gününde spot doğal gaz piyasasında 1000 metreküp referans fiyatı 23.129 lira oldu; işlem hacmi önceki günkü 7,94 milyon liradan 19,38 milyon liraya çıktı ve 838 bin metreküp gaz el değiştirdi. Elektrikte 2 Aralık için piyasa takas fiyatı aritmetik ortalaması 3.117,90 TL/MWh, ağırlıklı ortalaması 3.217,22 TL/MWh olarak belirlendi. Günlük gaz ve elektrik fiyatlarında BOTAŞ veya EPDK tarafında yeni bir tarife değişikliği bildirilmedi.",
-    "impact": "Spot gaz fiyatının Ekim sonundaki seviyelerin üzerinde seyretmesi enerji yoğun yerli tedarikçilerin maliyetlerine yansıyabilir; ambalaj ve kimyasal tedarikçilerinin Ocak fiyat listelerinde enerji kaynaklı artış taleplerinin takip edilmesi faydalı olabilir."
-   },
-   "en": {
-    "title": "Spot gas reference price at TRY 23,129; 2 Dec power PTF averages TRY 3,117.90/MWh",
-    "summary": "According to EPİAŞ data, the spot gas reference price for the 30 November gas day was TRY 23,129 per 1,000 m³; trading volume rose from TRY 7.94m the previous day to TRY 19.38m, with 838,000 m³ traded. In power, the day-ahead market clearing price for 2 December averaged TRY 3,117.90/MWh (weighted average TRY 3,217.22/MWh). No new BOTAŞ or EPDK tariff change was reported.",
-    "impact": "Spot gas trading above late-October levels may feed into costs of energy-intensive domestic suppliers; tracking energy-driven increase requests in packaging and chemical suppliers' January price lists may be worth considering."
-   },
-   "sources": [
-    {
-     "name": "Ekotürk / AA (1 Ara)",
-     "url": "https://www.ekoturk.com/sektorler/spot-enerji-piyasasinda-guncel-fiyatlar-aciklandi"
-    },
-    {
-     "name": "En Son Dakika / AA (1 Ara)",
-     "url": "https://www.ensondakika.com.tr/spot-piyasada-dogal-gaz-fiyatlari-1-aralik-2026/752228/"
-    }
-   ]
-  },
-  {
-   "cat": "logistics",
-   "priority": false,
-   "tr": {
-    "title": "Gürbulak'ta günlük ithalat yönlü araç girişi 400'e çıkarıldı; UND Rusya transit belgeleri için uyardı",
-    "summary": "Gürbulak sınır kapısında ithalat yönünde günlük araç giriş kapasitesi 180'den 400'e yükseltildi. Uluslararası Nakliyeciler Derneği (UND), Türkiye–Rusya ikili ve transit geçiş belgelerinin önümüzdeki günlerde tükenebileceği uyarısında bulundu. Aynı hafta AB, Türkiye'den hibrit otomobil ithalatı için 200 gün geçerli 126.320 araçlık kota açtı.",
-    "impact": "İran üzerinden kara yolu ithalatında sınır bekleme sürelerinin kısalması beklenirken Rusya ve Orta Asya bağlantılı kara taşımalarında belge sıkıntısı gecikme yaratabilir; bu güzergâhlardaki sevkiyatlar için nakliyecilerden belge durumunun ve teslim tarihlerinin teyit edilmesi önerilir."
-   },
-   "en": {
-    "title": "Gürbulak daily import-direction truck entries raised to 400; UND warns on Russia transit permits",
-    "summary": "Daily import-direction vehicle entry capacity at the Gürbulak border crossing was raised from 180 to 400. The International Transporters' Association (UND) warned that Türkiye–Russia bilateral and transit permits may run out in the coming days. In the same week the EU opened a 200-day quota of 126,320 vehicles for hybrid car imports from Türkiye.",
-    "impact": "Border waiting times for road imports via Iran should shorten, while permit shortages may delay road freight linked to Russia and Central Asia; confirming permit status and delivery dates with hauliers for shipments on these routes is recommended."
-   },
-   "sources": [
-    {
-     "name": "Ekonomi Politikası – Lojistikte haftanın özeti (30 Kas)",
-     "url": "https://ekonomipolitikasi.com.tr/lojistikte-haftanin-ozeti-23-29-kasim-2026/"
+     "name": "The National (27 Kas)",
+     "url": "https://www.thenationalnews.com/news/2026/11/27/russia-ukraine-war-increasingly-expanding-out-to-sea/"
     }
    ]
   }

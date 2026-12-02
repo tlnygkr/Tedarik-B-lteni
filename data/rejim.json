@@ -4,41 +4,41 @@
   "gosterge": "Küresel risk iştahı",
   "durum": "Temkinli toparlanma",
   "skor": 0,
-  "aciklama": "BIST 100 gün ortasında %1,05 artışla 11.059; Avrupa borsaları %0,6–0,9 yükseldi, ABD vadelileri artıda. VIX son olarak 23,7 ile 20'nin üzerinde."
+  "aciklama": "S&P 500 1 Aralık'ı %0,81 artışla 7.404, Nasdaq %1,31 artışla 24.800'de kapattı; Asya'da Nikkei ve Kospi yükselirken ABD vadelileri hafif ekside. VIX son olarak 23,7."
  },
  {
   "kod": "R2",
   "gosterge": "Küresel faiz yönü",
   "durum": "Sıkılaşma",
   "skor": -1,
-  "aciklama": "CME FedWatch'a göre Fed'in 9 Aralık'ta 25 bp artırma olasılığı %92; ABD 10 yıllık getirisi %4,97 civarında. Lagarde enflasyonda yukarı yönlü risk vurguladı."
+  "aciklama": "ABD'de Kasım ISM imalat endeksi 55,4; Fed'in 9 Aralık'ta 25 bp artırması bekleniyor. ABD 10 yıllık getirisi %4,93."
  },
  {
   "kod": "R3",
   "gosterge": "Dolar",
-  "durum": "Güçlü, geri çekiliyor",
+  "durum": "Güçlü",
   "skor": -1,
-  "aciklama": "Dolar endeksi 11:30'da %0,2 düşüşle 104,2'ye geriledi, EUR/USD 1,0920. TCMB dolar satış kuru 50,8380, euro 55,4804 TL."
+  "aciklama": "Dolar 21 ayın zirvesine yakın, EUR/USD 07:28'de 1,0854. Bugün geçerli TCMB satış kuru dolarda 50,8380, euroda 55,4804 TL; piyasada dolar 50,87, euro 55,28 TL (07:04)."
  },
  {
   "kod": "R4",
   "gosterge": "Türkiye risk algısı",
   "durum": "Kırılgan",
   "skor": -1,
-  "aciklama": "BIST 100 gün ortasında 11.059 (+%1,05); 2028 vadeli gösterge tahvil faizi %38,76. CDS (24 Kasım: 274) 7 ayın zirvesinde."
+  "aciklama": "BIST 100 1 Aralık'ı %1,79 artışla 11.140,63'te kapattı; 2028 vadeli tahvil faizi %38,75. CDS (24 Kasım: 274) 7 ayın zirvesinde."
  },
  {
   "kod": "R5",
   "gosterge": "Türkiye enflasyonu",
   "durum": "Yüksek, düşüş durdu",
   "skor": -1,
-  "aciklama": "Ekim TÜFE %29,77. İSO imalat PMI'da girdi maliyet artışı 3 ayın en düşüğüne yavaşladı; Kasım TÜFE 3 Aralık'ta."
+  "aciklama": "Ekim TÜFE %29,77; Piyasa Katılımcıları Anketi'nde yıl sonu beklentisi %30,04. Akaryakıtta ÖTV kaynaklı zam (motorin +3,60 TL/l). Kasım TÜFE 3 Aralık 10:00'da."
  },
  {
   "kod": "R6",
   "gosterge": "Enerji ve emtia",
   "durum": "Yüksek, oynak",
   "skor": -2,
-  "aciklama": "Brent 16:30'da %2,83 artışla 93,00 dolar; Hürmüz'de üç tankerin mayına çarptığı iddia edildi. Spot gaz GRF 23.129 TL/1000 m³ (30 Kasım)."
+  "aciklama": "Brent 07:44 TSİ'de 95,10 dolar (+%0,33); Hürmüz'den 29 Kasım'da yalnızca 3 geçiş (kriz öncesi ~85/gün). Ons altın 3.587 dolar."
  }
 ]
