@@ -2,43 +2,43 @@
  {
   "kod": "R1",
   "gosterge": "Küresel risk iştahı",
-  "durum": "Temkinli toparlanma",
+  "durum": "Temkinli",
   "skor": 0,
-  "aciklama": "S&P 500 1 Aralık'ı %0,81 artışla 7.404, Nasdaq %1,31 artışla 24.800'de kapattı; Asya'da Nikkei ve Kospi yükselirken ABD vadelileri hafif ekside. VIX son olarak 23,7."
+  "aciklama": "S&P 500 2 Aralık'ı yatay (7.401), Nasdaq %0,45 düşüşle 24.689'da kapattı; Dow 7. gün yükseldi. VIX %4,6 düşüşle 18,38; Asya'da Nikkei ve Kospi yükselişte, ABD vadelileri %0,5 ekside."
  },
  {
   "kod": "R2",
   "gosterge": "Küresel faiz yönü",
   "durum": "Sıkılaşma",
   "skor": -1,
-  "aciklama": "ABD'de Kasım ISM imalat endeksi 55,4; Fed'in 9 Aralık'ta 25 bp artırması bekleniyor. ABD 10 yıllık getirisi %4,93."
+  "aciklama": "FedWatch'a göre 9 Aralık'ta 25 bp artırım olasılığı %91,3; ABD 10 yıllık getirisi %5,07. ECB'den Kocher görünüm değişmezse artırım gerekebileceğini söyledi."
  },
  {
   "kod": "R3",
   "gosterge": "Dolar",
   "durum": "Güçlü",
   "skor": -1,
-  "aciklama": "Dolar 21 ayın zirvesine yakın, EUR/USD 07:28'de 1,0854. Bugün geçerli TCMB satış kuru dolarda 50,8380, euroda 55,4804 TL; piyasada dolar 50,87, euro 55,28 TL (07:04)."
+  "aciklama": "DXY 104,92, EUR/USD 1,0858. Bugün geçerli TCMB satış kuru dolarda 50,8592, euroda 55,2432 TL; piyasada dolar 50,89, euro 55,20 TL (07:26)."
  },
  {
   "kod": "R4",
   "gosterge": "Türkiye risk algısı",
   "durum": "Kırılgan",
   "skor": -1,
-  "aciklama": "BIST 100 1 Aralık'ı %1,79 artışla 11.140,63'te kapattı; 2028 vadeli tahvil faizi %38,75. CDS (24 Kasım: 274) 7 ayın zirvesinde."
+  "aciklama": "BIST 100 2 Aralık'ı %0,30 düşüşle 11.107,58'de kapattı; 2028 vadeli tahvilin basit faizi %38,31. CDS (24 Kasım: 274) 7 ayın zirvesinde."
  },
  {
   "kod": "R5",
   "gosterge": "Türkiye enflasyonu",
-  "durum": "Yüksek, düşüş durdu",
+  "durum": "Yüksek, veri bugün",
   "skor": -1,
-  "aciklama": "Ekim TÜFE %29,77; Piyasa Katılımcıları Anketi'nde yıl sonu beklentisi %30,04. Akaryakıtta ÖTV kaynaklı zam (motorin +3,60 TL/l). Kasım TÜFE 3 Aralık 10:00'da."
+  "aciklama": "Ekim TÜFE %29,77; yıl sonu beklentisi %30,04. Akaryakıtta ÖTV kaynaklı zam (motorin +3,60 TL/l). Kasım TÜFE bugün 10:00'da."
  },
  {
   "kod": "R6",
   "gosterge": "Enerji ve emtia",
   "durum": "Yüksek, oynak",
   "skor": -2,
-  "aciklama": "Brent 07:44 TSİ'de 95,10 dolar (+%0,33); Hürmüz'den 29 Kasım'da yalnızca 3 geçiş (kriz öncesi ~85/gün). Ons altın 3.587 dolar."
+  "aciklama": "Brent 07:44 TSİ'de 95,32 dolar (−0,01 (−%0,01)); İran 5 tankerin mayına çarptığını öne sürdü. Ons altın 3.636 dolar, BDI 3.140."
  }
 ]
